@@ -1,6 +1,6 @@
 # Submission
 
-Fork URL: <!-- paste the URL of your fork here -->
+Fork URL: https://github.com/Gr33d0/devops-lab-deploy-script
 
 ## Files to commit
 
